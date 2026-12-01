@@ -20,7 +20,6 @@ import (
 	"testing"
 
 	models "github.com/blinklabs-io/cardano-models"
-
 	"github.com/blinklabs-io/gouroboros/cbor"
 	"github.com/stretchr/testify/require"
 )
