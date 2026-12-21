@@ -3,7 +3,7 @@ module github.com/blinklabs-io/cardano-models
 go 1.26.11
 
 require (
-	github.com/blinklabs-io/gouroboros v0.225.4
+	github.com/blinklabs-io/gouroboros v0.227.1
 	github.com/fxamacker/cbor/v2 v2.10.0
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/stretchr/testify v1.12.1
